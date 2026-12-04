@@ -1,0 +1,28 @@
+### JohnMikron
+
+Working on CUDA inference kernels, LLM runtime profiling, and concurrency in Python.
+
+**CUDA / llama.cpp**
+- [OVHai-LLM/llama.cpp#8](https://github.com/OVHai-LLM/llama.cpp/pull/8): Fused F32 MMVQ, GPU-grouped MoE (`GGML_OP_OLALA_MOE`), and register-resident Mamba-3 MIMO / Geodesic CUDA kernels for `Olala-v1.0-mini-7A1B`.
+  - `tg128` went from `12.95` to `154.78 t/s` (~12x) on RTX 3060 12GB (`sm_86`, Q5_K_M), verified on H100, `959/959` `test-backend-ops` passing.
+- [JohnMikron/llama.cpp Releases](https://github.com/JohnMikron/llama.cpp/releases): Prebuilt Windows x64 CUDA 12.8 binaries (`sm_86` / `sm_89`).
+
+**LLM Systems & KV-Cache Forensics**
+- [JohnMikron/spark-x-4b-systems-eval](https://github.com/JohnMikron/spark-x-4b-systems-eval): Agentic systems evaluation, C11/Rust/Python prototypes, and KV-cache telemetry for Spark-X2.6 (4B & 1.7B).
+- [XHToken/Spark-X2.6#33](https://github.com/XHToken/Spark-X2.6/discussions/33): 131K-context KV-cache compaction analysis.
+
+**Python 3.13+ Free-Threading (No-GIL)**
+- [JohnMikron/Atomix](https://github.com/JohnMikron/Atomix): Pure-Python Software Transactional Memory (STM) with MVCC snapshot isolation, adaptive history reaping, and persistent HAMT structures.
+
+**Runtime Debugging**
+- [deepseek-ai/deepseek-harness#6649](https://github.com/deepseek-ai/deepseek-harness/discussions/6649): Diagnosed NTFS nanosecond timestamp jitter and cross-drive path resolution issues on Windows.
+
+**Hugging Face Benchmarks**
+- [Olala-v1.0-mini-7A1B-GGUF (#5)](https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B-GGUF/discussions/5)
+- [Olala-v1.0-mini-7A1B-APEX-GGUF (#1)](https://huggingface.co/Myric/Olala-v1.0-mini-7A1B-APEX-GGUF/discussions/1)
+- [Spark-X2.6-4B (#58)](https://huggingface.co/XHToken/Spark-X2.6-4B/discussions/58)
+
+**Contact**
+- Email: `johnmikron [at] proton.me`
+- [GitHub Discussions](https://github.com/JohnMikron/JohnMikron/discussions)
+- [huggingface.co/JohnMikron](https://huggingface.co/JohnMikron)
