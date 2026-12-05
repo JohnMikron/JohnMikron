@@ -3,7 +3,7 @@
 Working on CUDA inference kernels, LLM runtime profiling, and concurrency in Python.
 
 **CUDA / llama.cpp**
-- [OVHai-LLM/llama.cpp#8](https://github.com/OVHai-LLM/llama.cpp/pull/8): Fused F32 MMVQ, GPU-grouped MoE (`GGML_OP_OLALA_MOE`), and register-resident Mamba-3 MIMO / Geodesic CUDA kernels for `Olala-v1.0-mini-7A1B`.
+- [OVHai-LLM/llama.cpp#8](https://github.com/OVHai-LLM/llama.cpp/pull/8): Fused F32 MMVQ, GPU-grouped MoE (`GGML_OP_OLALA_MOE`), and T=1 Mamba-3 MIMO decode (with cache fusion) / Geodesic CUDA kernels for `Olala-v1.0-mini-7A1B`.
   - `tg128` went from `12.95` to `154.78 t/s` (~12x) on RTX 3060 12GB (`sm_86`, Q5_K_M; `986/986` `test-backend-ops` passing after Dec 1 sync) and `73` to `186 t/s` on NVIDIA H100 (`sm_90`, `16,943/16,943` `test-backend-ops` passing).
 - [JohnMikron/llama.cpp Releases](https://github.com/JohnMikron/llama.cpp/releases): Prebuilt Windows x64 CUDA 12.8 binaries (`sm_86` / `sm_89`).
 
@@ -12,7 +12,7 @@ Working on CUDA inference kernels, LLM runtime profiling, and concurrency in Pyt
 - [XHToken/Spark-X2.6#33](https://github.com/XHToken/Spark-X2.6/discussions/33): 131K-context KV-cache compaction analysis.
 
 **Python 3.13+ Free-Threading (No-GIL)**
-- [JohnMikron/Atomix](https://github.com/JohnMikron/Atomix): Pure-Python Software Transactional Memory (STM) with MVCC snapshot isolation, adaptive history reaping, and persistent HAMT structures.
+- [JohnMikron/Atomix](https://github.com/JohnMikron/Atomix) ([PyPI: `atomix-stm` v4.4.0](https://pypi.org/project/atomix-stm/)): Pure-Python Software Transactional Memory (STM) with MVCC snapshot isolation, adaptive history reaping, and persistent HAMT structures.
 
 **Agent Security / Rust WASM**
 - [JohnMikron/zeroclaw-solana-payguard](https://github.com/JohnMikron/zeroclaw-solana-payguard): Solana Pay POS terminal, Token-2022 TLV parsing, net-delta spend firewall, and prompt-injection-proof WASM plugin for ZeroClaw.
