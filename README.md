@@ -10,7 +10,7 @@ Working on CUDA inference kernels, LLM runtime profiling, and concurrency in Pyt
 
 **LLM Systems & KV-Cache Forensics**
 - [JohnMikron/spark-x-4b-systems-eval](https://github.com/JohnMikron/spark-x-4b-systems-eval): Agentic systems evaluation, C11/Rust/Python prototypes, and KV-cache telemetry for Spark-X2.6 (4B & 1.7B).
-- [XHToken/Spark-X2.6#33](https://github.com/XHToken/Spark-X2.6/discussions/33): 131K-context KV-cache compaction analysis.
+- [XHToken/Spark-X2.6#33](https://github.com/XHToken/Spark-X2.6/discussions/33), [#19](https://github.com/XHToken/Spark-X2.6/issues/19), [#20](https://github.com/XHToken/Spark-X2.6/issues/20): 131K KV-cache compaction forensics, 3-seed thinking convergence & DSpark speculative decoding (`2.46×` decode / `145.95 tok/s` on RTX 3060 + Windows MSVC build patch).
 
 **Python 3.13+ Free-Threading (No-GIL)**
 - [JohnMikron/Atomix](https://github.com/JohnMikron/Atomix) ([PyPI: `atomix-stm` v4.4.0](https://pypi.org/project/atomix-stm/)): Pure-Python Software Transactional Memory (STM) with MVCC snapshot isolation, adaptive history reaping, and persistent HAMT structures.
