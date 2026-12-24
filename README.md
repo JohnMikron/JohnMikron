@@ -29,7 +29,7 @@ CUDA inference kernels, Windows/WDDM GPU runtimes, LLM systems profiling, and fr
 - **[deepseek-ai/deepseek-harness#6649](https://github.com/deepseek-ai/deepseek-harness/discussions/6649)**: Diagnosed Windows NTFS nanosecond timestamp jitter and cross-drive path resolution bugs.
 
 **Original Systems Projects**
-- **[JohnMikron/Atomix](https://github.com/JohnMikron/Atomix)** ([PyPI: `atomix-stm` v4.4.0](https://pypi.org/project/atomix-stm/)): Pure-Python Software Transactional Memory (STM) for Python 3.13+ free-threading (No-GIL) with MVCC snapshot isolation, adaptive history reaping, and persistent HAMT structures.
+- **[JohnMikron/Atomix](https://github.com/JohnMikron/Atomix)** ([PyPI: `atomix-stm` v5.0.0](https://pypi.org/project/atomix-stm/)): Rust/PyO3 (`gil_used=false`) + pure-Python free-threading concurrency primitives (`ConcurrentDict`, `AtomicCounter`, Sharded LRU, `asyncio` bridge) and deadlock-free TL2/MVCC STM for Python 3.13t/3.14t.
 - **[JohnMikron/zeroclaw-solana-payguard](https://github.com/JohnMikron/zeroclaw-solana-payguard)**: Rust/WASM prompt-injection-proof spend firewall, Token-2022 TLV parser, and Solana Pay POS terminal for ZeroClaw.
 
 **Hugging Face Benchmarks**
